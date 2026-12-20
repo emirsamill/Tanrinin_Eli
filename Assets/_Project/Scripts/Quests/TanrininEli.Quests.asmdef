@@ -1,0 +1,17 @@
+{
+    "name": "TanrininEli.Quests",
+    "rootNamespace": "TanrininEli.Quests",
+    "references": [
+        "TanrininEli.Core",
+        "TanrininEli.Inventory"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

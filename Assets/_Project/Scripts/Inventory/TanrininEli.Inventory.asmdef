@@ -1,0 +1,16 @@
+{
+    "name": "TanrininEli.Inventory",
+    "rootNamespace": "TanrininEli.Inventory",
+    "references": [
+        "TanrininEli.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,17 @@
+{
+    "name": "TanrininEli.Player",
+    "rootNamespace": "TanrininEli.Player",
+    "references": [
+        "TanrininEli.Core",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
